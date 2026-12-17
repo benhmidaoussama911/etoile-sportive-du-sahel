@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Étoile Sportive du Sahel (ESS) — History, Honours, Stadium Photo, and Club Legends of Jawharat El-Sahel since 1925. Built purely with HTML and CSS.">
+  <title>Étoile Sportive du Sahel — Jawharat El-Sahel (Est. 1925)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Navigation (Pure CSS mobile drawer via checkbox) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Étoile Sportive du Sahel Home">
+        <span class="brand-star" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="36" height="36" focusable="false">
+            <circle cx="32" cy="32" r="30" fill="#C8102E" stroke="#FFFFFF" stroke-width="2.5"/>
+            <polygon points="32,10 38.2,24.8 54,26.2 42,36.8 45.6,52.4 32,44.2 18.4,52.4 22,36.8 10,26.2 25.8,24.8" fill="#FFFFFF"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Étoile Sportive du Sahel</strong>
+          <small>Sousse, Tunisia • Est. 1925</small>
+        </span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#photo">Club Photo</a>
+        <a href="#history">History</a>
+        <a href="#titles">Titles &amp; Honours</a>
+        <a href="#legends">Legends</a>
+        <a href="#multisport">Multisport</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="top" class="hero">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="star-dot" aria-hidden="true">★</span>
+            <span>Founded 11 May 1925 • Jawharat El-Sahel</span>
+          </div>
+          <h1>L’Étoile Rouge et Blanche</h1>
+          <p class="hero-subtitle">
+            Born in the heart of Sousse to unite the Tunisian Sahel, <strong>Étoile Sportive du Sahel (ESS)</strong> stands among Africa’s most decorated clubs — a century-long story of crimson passion, attacking football, and continental supremacy.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#titles">Explore Trophy Cabinet</a>
+            <a class="btn btn-ghost" href="#legends">Meet Club Legends</a>
+          </div>
+
+          <dl class="hero-stats" aria-label="Club key figures">
+            <div class="stat-box">
+              <dt>Founded</dt>
+              <dd>1925</dd>
+            </div>
+            <div class="stat-box">
+              <dt>League Titles</dt>
+              <dd>11</dd>
+            </div>
+            <div class="stat-box">
+              <dt>Tunisian Cups</dt>
+              <dd>10</dd>
+            </div>
+            <div class="stat-box">
+              <dt>CAF Trophies</dt>
+              <dd>9 <span class="stat-note">Record</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Featured Club Photo Card -->
+        <figure id="photo" class="hero-photo-card">
+          <div class="photo-frame">
+            <img
+              src="images/ess-stadium.jpg"
+              alt="Stade Olympique de Sousse, home of Étoile Sportive du Sahel, glowing under dusk floodlights with red-and-white supporters filling the stands"
+              width="1280"
+              height="720"
+            >
+            <span class="photo-badge">Home Ground • Sousse</span>
+          </div>
+          <figcaption class="photo-caption">
+            <div class="caption-title">
+              <strong>Stade Olympique de Sousse</strong>
+              <span>Capacity: 40,000 (Renovated 2022)</span>
+            </div>
+            <p>
+              The fortress of <em>Les Étoilistes</em> — bathed in red and white under Mediterranean twilight, where ESS forged domestic dynasties and historic continental nights.
+            </p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Identity Strip -->
+    <section class="identity-strip" aria-label="Club identity summary">
+      <div class="container identity-grid">
+        <div class="identity-item">
+          <span class="identity-label">Full Name</span>
+          <strong>Étoile Sportive du Sahel (ESS)</strong>
+        </div>
+        <div class="identity-item">
+          <span class="identity-label">Nicknames</span>
+          <strong>Jawharat El-Sahel • The Red &amp; White</strong>
+        </div>
+        <div class="identity-item">
+          <span class="identity-label">Colours</span>
+          <strong>
+            <span class="swatch swatch-red" aria-hidden="true"></span> Crimson Red &amp;
+            <span class="swatch swatch-white" aria-hidden="true"></span> Pure White
+          </strong>
+        </div>
+        <div class="identity-item">
+          <span class="identity-label">First President</span>
+          <strong>Chedly Boujemla (1925)</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- History Section -->
+    <section id="history" class="section section-light">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-kicker">1925 — Present</span>
+          <h2>The History of Étoile Sportive du Sahel</h2>
+          <p class="section-lead">
+            From a modest meeting room in Sousse’s old town to conquering Cairo and representing Africa on the world stage.
+          </p>
+        </header>
+
+        <div class="timeline">
+          <article class="timeline-card">
+            <div class="timeline-era">
+              <span class="era-year">1925</span>
+              <span class="era-tag">Origins</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Birth of the Pearl of the Sahel</h3>
+              <p>
+                On <strong>11 May 1925</strong>, a public meeting was held at the Association of the Ancient French-Arab School on Laroussi Zarouk Street in Sousse. Founders led by first president <strong>Chedly Boujemla</strong>, treasurer/leader <strong>Ali Laârbi</strong>, and first sports director <strong>Ahmed Zeglaoui</strong> rejected the local name <em>“La Soussienne”</em> in favour of <strong>Étoile Sportive du Sahel</strong> so the club would represent the entire Sahel region.
+              </p>
+              <p>
+                Choosing red and white in tribute to the Tunisian national flag, ESS quickly became a vital cultural and sporting symbol of Tunisian identity during the protectorate era.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-card">
+            <div class="timeline-era">
+              <span class="era-year">1950–1978</span>
+              <span class="era-tag">Foundation Era</span>
+            </div>
+            <div class="timeline-body">
+              <h3>First Crowns &amp; The Chetali Revolution</h3>
+              <p>
+                ESS captured its maiden Tunisian Championship in <strong>1950</strong>, followed by post-independence league triumphs in <strong>1958, 1963, 1966, and 1972</strong> alongside Tunisian Cups in <strong>1959, 1963, 1974, and 1975</strong>.
+              </p>
+              <p>
+                Powered by all-time top scorer <strong>Habib Mougou</strong> in the 1950s and later transformed by player-turned-manager <strong>Abdelmajid Chetali</strong> (coach 1971–1978), Étoile became renowned across North Africa for fluid, fearless attacking football — a blueprint Chetali later carried to Tunisia’s historic 1978 FIFA World Cup campaign.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-card">
+            <div class="timeline-era">
+              <span class="era-year">1995–2008</span>
+              <span class="era-tag">Golden Age</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Conquering Africa &amp; The 2007 Cairo Triumph</h3>
+              <p>
+                Between 1995 and 2008, ESS established a Tunisian record across African competitions: winning the <strong>CAF Cup (1995, 1999)</strong>, the <strong>African Cup Winners’ Cup (1997, 2003)</strong>, the <strong>CAF Confederation Cup (2006)</strong>, and two <strong>CAF Super Cups (1998, 2008)</strong>.
+              </p>
+              <p>
+                The crowning night arrived on <strong>9 November 2007</strong>. After a 0–0 first leg in Sousse, Étoile travelled to Cairo International Stadium before 74,000 fans and stunned defending champions Al Ahly <strong>3–1</strong> to lift their first <strong>CAF Champions League</strong> trophy and qualify for the 2007 FIFA Club World Cup in Japan.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-card">
+            <div class="timeline-era">
+              <span class="era-year">2012–2023</span>
+              <span class="era-tag">Modern Era</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Sustained Excellence &amp; Modern Fortress</h3>
+              <p>
+                In the modern era, Étoile added three Tunisian Cups in four years (<strong>2012, 2014, 2015</strong>), a second <strong>CAF Confederation Cup (2015)</strong>, Ligue 1 titles in <strong>2016</strong> and <strong>2022–23</strong>, and the <strong>2019 Arab Club Champions Cup</strong>.
+              </p>
+              <p>
+                In <strong>2022</strong>, a major expansion of the Stade Olympique de Sousse boosted capacity to <strong>40,000 spectators</strong>, equipping the Red and White for its centenary era.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Titles & Honours Section (Pure CSS Filter Tabs) -->
+    <section id="titles" class="section section-dark">
+      <div class="container">
+        <header class="section-header section-header-dark">
+          <span class="section-kicker">Palmarès • Trophy Cabinet</span>
+          <h2>Honours &amp; Major Titles</h2>
+          <p class="section-lead">
+            With 9 CAF trophies — a record among Tunisian clubs — alongside 11 league crowns and 10 national cups, ESS boasts one of Africa’s richest trophy rooms.
+          </p>
+        </header>
+
+        <!-- Pure CSS Interactive Radio Tabs -->
+        <div class="honours-tabs">
+          <input type="radio" name="honour-filter" id="tab-all" class="tab-input" checked>
+          <input type="radio" name="honour-filter" id="tab-continental" class="tab-input">
+          <input type="radio" name="honour-filter" id="tab-domestic" class="tab-input">
+
+          <div class="tab-controls" aria-label="Filter honours by category">
+            <label for="tab-all" class="tab-pill">All Football Honours</label>
+            <label for="tab-continental" class="tab-pill">Continental &amp; Arab (10)</label>
+            <label for="tab-domestic" class="tab-pill">Domestic Honours (25)</label>
+          </div>
+
+          <div class="trophies-grid">
+            <!-- Continental & Arab -->
+            <article class="trophy-card trophy-continental trophy-highlight">
+              <div class="trophy-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="40" height="40">
+                  <path d="M14 8h20v8c0 6.5-4.5 11.5-10 12.5C18.5 27.5 14 22.5 14 16V8z" fill="none" stroke="#E5C158" stroke-width="2.5"/>
+                  <path d="M14 11H8c0 6 3 9 6 10M34 11h6c0 6-3 9-6 10M24 28.5V36M17 36h14v4H17z" fill="none" stroke="#E5C158" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="trophy-count">1×</div>
+              <h3>CAF Champions League</h3>
+              <p class="trophy-scope">African Tier 1 • Historic Crown</p>
+              <ul class="trophy-years">
+                <li><strong>2007</strong> (3–1 aggregate vs. Al Ahly in Cairo)</li>
+              </ul>
+            </article>
+
+            <article class="trophy-card trophy-continental">
+              <div class="trophy-icon" aria-hidden="true">★</div>
+              <div class="trophy-count">2×</div>
+              <h3>CAF Confederation Cup</h3>
+              <p class="trophy-scope">Continental Competition</p>
+              <ul class="trophy-years">
+                <li><strong>2006</strong>, <strong>2015</strong></li>
+              </ul>
+            </article>
+
+            <article class="trophy-card trophy-continental">
+              <div class="trophy-icon" aria-hidden="true">★</div>
+              <div class="trophy-count">2×</div>
+              <h3>CAF Cup</h3>
+              <p class="trophy-scope">Predecessor to Confederation Cup</p>
+              <ul class="trophy-years">
+                <li><strong>1995</strong>, <strong>1999</strong></li>
+              </ul>
+            </article>
+
+            <article class="trophy-card trophy-continental">
+              <div class="trophy-icon" aria-hidden="true">★</div>
+              <div class="trophy-count">2×</div>
+              <h3>African Cup Winners’ Cup</h3>
+              <p class="trophy-scope">Continental Cup Winners</p>
+              <ul class="trophy-years">
+                <li><strong>1997</strong>, <strong>2003</strong></li>
+              </ul>
+            </article>
+
+            <article class="trophy-card trophy-continental">
+              <div class="trophy-icon" aria-hidden="true">★</div>
+              <div class="trophy-count">2×</div>
+              <h3>CAF Super Cup</h3>
+              <p class="trophy-scope">Champions vs. Cup Winners</p>
+              <ul class="trophy-years">
+                <li><strong>1998</strong>, <strong>2008</strong></li>
+              </ul>
+            </article>
+
+            <article class="trophy-card trophy-continental">
+              <div class="trophy-icon" aria-hidden="true">★</div>
+              <div class="trophy-count">1×</div>
+              <h3>Arab Club Champions Cup</h3>
+              <p class="trophy-scope">Regional Arab Championship</p>
+              <ul class="trophy-years">
+                <li><strong>2019</strong></li>
+              </ul>
+            </article>
+
+            <!-- Domestic -->
+            <article class="trophy-card trophy-domestic trophy-highlight">
+              <div class="trophy-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="40" height="40">
+                  <polygon points="24,6 29,18 42,19 32,28 35,41 24,34 13,41 16,28 6,19 19,18" fill="none" stroke="#E5C158" stroke-width="2.5" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <div class="trophy-count">11×</div>
+              <h3>Tunisian Ligue Professionnelle 1</h3>
+              <p class="trophy-scope">National Championship (1950–2023)</p>
+              <ul class="trophy-years">
+                <li>1950, 1958, 1963, 1966, 1972, 1986, 1987, 1997, 2007, 2016, <strong>2023</strong></li>
+              </ul>
+            </article>
+
+            <article class="trophy-card trophy-domestic">
+              <div class="trophy-icon" aria-hidden="true">🏆</div>
+              <div class="trophy-count">10×</div>
+              <h3>Tunisian Cup</h3>
+              <p class="trophy-scope">National Knock-out Cup</p>
+              <ul class="trophy-years">
+                <li>1959, 1963, 1974, 1975, 1981, 1983, 1996, 2012, 2014, <strong>2015</strong></li>
+              </ul>
+            </article>
+
+            <article class="trophy-card trophy-domestic">
+              <div class="trophy-icon" aria-hidden="true">🛡️</div>
+              <div class="trophy-count">3×</div>
+              <h3>Tunisian Super Cup</h3>
+              <p class="trophy-scope">Domestic Super Cup</p>
+              <ul class="trophy-years">
+                <li>3-time national Super Cup winners</li>
+              </ul>
+            </article>
+
+            <article class="trophy-card trophy-domestic">
+              <div class="trophy-icon" aria-hidden="true">🥇</div>
+              <div class="trophy-count">1×</div>
+              <h3>Tunisian League Cup</h3>
+              <p class="trophy-scope">Domestic League Cup</p>
+              <ul class="trophy-years">
+                <li><strong>2005</strong></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Club Legends Section -->
+    <section id="legends" class="section section-light">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-kicker">Hall of Fame</span>
+          <h2>Legends of Étoile Sportive du Sahel</h2>
+          <p class="section-lead">
+            Goalscorers, playmakers, tactical visionaries, and fearless captains who shaped the Red &amp; White legacy across generations.
+          </p>
+        </header>
+
+        <div class="legends-grid">
+          <article class="legend-card">
+            <div class="legend-crest">
+              <span class="legend-monogram" aria-hidden="true">HM</span>
+              <div>
+                <span class="legend-era">1944–1963 • Striker</span>
+                <h3>Habib Mougou</h3>
+              </div>
+            </div>
+            <p class="legend-nickname">“Tête d’or” (The Golden Head)</p>
+            <p>
+              The ultimate icon of ESS’s founding decades, Mougou holds the club’s all-time records with <strong>421 appearances</strong> and <strong>156 goals</strong>, leading Tunisia’s scoring charts in 1955–56 and 1957–58.
+            </p>
+            <details class="legend-dossier">
+              <summary>Career Legacy</summary>
+              <p>Anchored Étoile’s transition from pre-independence champions (1950) to post-independence dominance (1958, 1963 league titles and 1959, 1963 Cups).</p>
+            </details>
+          </article>
+
+          <article class="legend-card">
+            <div class="legend-crest">
+              <span class="legend-monogram" aria-hidden="true">AC</span>
+              <div>
+                <span class="legend-era">1957–1978 • Midfielder &amp; Coach</span>
+                <h3>Abdelmajid Chetali</h3>
+              </div>
+            </div>
+            <p class="legend-nickname">The Architect of Attacking Football</p>
+            <p>
+              Star midfielder until 1968 and iconic manager from 1971 to 1978, Chetali instilled a bold offensive philosophy at ESS before guiding Tunisia at the <strong>1978 FIFA World Cup</strong>.
+            </p>
+            <details class="legend-dossier">
+              <summary>Career Legacy</summary>
+              <p>Won league and cup honours as a player and coached Étoile to the 1972 league title plus back-to-back Tunisian Cups in 1974 and 1975.</p>
+            </details>
+          </article>
+
+          <article class="legend-card">
+            <div class="legend-crest">
+              <span class="legend-monogram" aria-hidden="true">OJ</span>
+              <div>
+                <span class="legend-era">1970s–Present • Striker &amp; President</span>
+                <h3>Othman Jenayah</h3>
+              </div>
+            </div>
+            <p class="legend-nickname">Goalscorer &amp; Honorary President</p>
+            <p>
+              A prolific forward of the golden 1970s and Tunisian league top scorer, Jenayah later steered the club as an influential president and was named <strong>Honorary President</strong> of ESS.
+            </p>
+            <details class="legend-dossier">
+              <summary>Career Legacy</summary>
+              <p>Bridged eras on the pitch and in the boardroom, helping transform Étoile into a continental powerhouse in the 1990s and 2000s.</p>
+            </details>
+          </article>
+
+          <article class="legend-card">
+            <div class="legend-crest">
+              <span class="legend-monogram" aria-hidden="true">RB</span>
+              <div>
+                <span class="legend-era">1970s • Winger &amp; Forward</span>
+                <h3>Raouf Ben Aziza</h3>
+              </div>
+            </div>
+            <p class="legend-nickname">The Electric Winger</p>
+            <p>
+              Renowned for blistering pace and clinical finishing, Ben Aziza finished Tunisian league top scorer in <strong>1976 and 1978</strong> and won <strong>Tunisian Player of the Year in 1978</strong>.
+            </p>
+            <details class="legend-dossier">
+              <summary>Career Legacy</summary>
+              <p>Represented Tunisia at the 1978 FIFA World Cup in Argentina after dazzling Sousse supporters under Chetali’s attacking system.</p>
+            </details>
+          </article>
+
+          <article class="legend-card">
+            <div class="legend-crest">
+              <span class="legend-monogram" aria-hidden="true">ZB</span>
+              <div>
+                <span class="legend-era">1990s • Playmaker</span>
+                <h3>Zoubeir Baya</h3>
+              </div>
+            </div>
+            <p class="legend-nickname">The Maestro of the Nineties</p>
+            <p>
+              One of Tunisia’s finest technical midfielders, Baya orchestrated ESS’s resurgence — lifting the <strong>1995 and 1999 CAF Cups</strong> and the 1997 league crown before starring for SC Freiburg in Germany.
+            </p>
+            <details class="legend-dossier">
+              <summary>Career Legacy</summary>
+              <p>Multi-time Tunisian Player of the Year who became a trailblazer for Tunisian playmakers in the European top flight.</p>
+            </details>
+          </article>
+
+          <article class="legend-card">
+            <div class="legend-crest">
+              <span class="legend-monogram" aria-hidden="true">KG</span>
+              <div>
+                <span class="legend-era">1990s–2000s • Midfielder</span>
+                <h3>Kaies Ghodhbane</h3>
+              </div>
+            </div>
+            <p class="legend-nickname">The Tireless Engine</p>
+            <p>
+              A commanding box-to-box presence, Ghodhbane was a cornerstone of Étoile’s continental campaigns and an indispensable leader for the Tunisian national team.
+            </p>
+            <details class="legend-dossier">
+              <summary>Career Legacy</summary>
+              <p>Helped anchor ESS’s dominant midfield through the 1990s CAF Cup and Cup Winners’ Cup triumphs and Tunisia’s 2004 AFCON generation.</p>
+            </details>
+          </article>
+
+          <article class="legend-card">
+            <div class="legend-crest">
+              <span class="legend-monogram" aria-hidden="true">FS</span>
+              <div>
+                <span class="legend-era">1998–2000 • Striker</span>
+                <h3>Francileudo Santos</h3>
+              </div>
+            </div>
+            <p class="legend-nickname">Clinical Finisher</p>
+            <p>
+              The Brazilian-born striker exploded onto the Tunisian scene in Sousse’s red and white, showcasing lethal instincts in the box before starring in Ligue 1 and winning AFCON 2004 with Tunisia.
+            </p>
+            <details class="legend-dossier">
+              <summary>Career Legacy</summary>
+              <p>Celebrated as one of the sharpest finishers to wear the ESS shirt, forming part of the late-1990s continental winning squads.</p>
+            </details>
+          </article>
+
+          <article class="legend-card">
+            <div class="legend-crest">
+              <span class="legend-monogram" aria-hidden="true">AM</span>
+              <div>
+                <span class="legend-era">2003–2023 • Goalkeeper</span>
+                <h3>Aymen Mathlouthi</h3>
+              </div>
+            </div>
+            <p class="legend-nickname">“Balbouli” — Captain &amp; Guardian</p>
+            <p>
+              A monumental goalkeeper and longtime captain of both ESS and Tunisia, Mathlouthi lifted the <strong>2007 CAF Champions League</strong>, <strong>2006 &amp; 2015 Confederation Cups</strong>, and multiple league and cup trophies.
+            </p>
+            <details class="legend-dossier">
+              <summary>Career Legacy</summary>
+              <p>Embodied loyalty and big-match composure across two decades in Sousse, returning to celebrate the 2022–23 league title.</p>
+            </details>
+          </article>
+
+          <article class="legend-card">
+            <div class="legend-crest">
+              <span class="legend-monogram legend-monogram-duo" aria-hidden="true">AC<br>YC</span>
+              <div>
+                <span class="legend-era">2000s–2020s • Modern Icons</span>
+                <h3>Amine Chermiti &amp; Yassine Chikhaoui</h3>
+              </div>
+            </div>
+            <p class="legend-nickname">Champions of Africa &amp; Club Captains</p>
+            <p>
+              Homegrown striker <strong>Amine Chermiti</strong> spearheaded the 2007 CAF Champions League triumph (scoring in Cairo), while gifted playmaker and captain <strong>Yassine Chikhaoui</strong> became a modern symbol of elegance in Sousse.
+            </p>
+            <details class="legend-dossier">
+              <summary>Career Legacy</summary>
+              <p>Together with alumni like Aymen Abdennour and Youssef Msakni (youth product), they carried ESS’s academy reputation worldwide.</p>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multisport Heritage Section -->
+    <section id="multisport" class="section section-tint">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-kicker">Omnisports Powerhouse</span>
+          <h2>Beyond Football: Basketball, Handball &amp; Volleyball</h2>
+          <p class="section-lead">
+            Étoile Sportive du Sahel is a full omnisports institution, collecting domestic and African championships across major indoor arenas.
+          </p>
+        </header>
+
+        <div class="multisport-grid">
+          <article class="sport-card">
+            <span class="sport-badge">Basketball</span>
+            <h3>African Champions (2011)</h3>
+            <p>
+              Winners of <strong>6 Tunisian Championships</strong>, <strong>5 Tunisian Cups</strong>, and the <strong>2011 FIBA Africa Clubs Champions Cup</strong>. Developed Tunisian stars including NBA pioneer <strong>Salah Mejri</strong> and <strong>Makrem Ben Romdhane</strong>.
+            </p>
+          </article>
+
+          <article class="sport-card">
+            <span class="sport-badge">Handball</span>
+            <h3>Continental Giants</h3>
+            <p>
+              One of North Africa’s premier handball clubs, capturing numerous Tunisian league and cup titles alongside multiple <strong>African Champions League</strong> and <strong>African Super Cup</strong> trophies.
+            </p>
+          </article>
+
+          <article class="sport-card">
+            <span class="sport-badge">Volleyball</span>
+            <h3>Dominant Dynasty</h3>
+            <p>
+              Multiple-time Tunisian national league and cup champions, as well as champions on the continental stage with multiple <strong>African Club Championship</strong> victories.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="star-dot" aria-hidden="true">★</span>
+        <div>
+          <strong>Étoile Sportive du Sahel — Sousse, Tunisia</strong>
+          <p>Founded 11 May 1925 • Built strictly with semantic HTML5 &amp; CSS3 (zero JavaScript).</p>
+        </div>
+      </div>
+      <a class="back-top" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
